@@ -1,0 +1,45 @@
+# ─── Font ────────────────────────────────────────────────────────────
+font-family = Maple Mono NF CN
+font-size = 14
+font-thicken = true
+
+# ─── Fallout / Pip-Boy phosphor palette ──────────────────────────────
+background = 071107
+foreground = 4aff5a
+cursor-color = 7dff8a
+cursor-text-color = 071107
+cursor-style = block
+cursor-style-blink = true
+selection-background = 1f5f25
+selection-foreground = d6ffd6
+minimum-contrast = 1.05
+window-colorspace = display-p3
+
+# 16-color ANSI — wasteland greens with amber / rust / vault accents
+palette = 0=#0a1a0a
+palette = 1=#ff5f4a
+palette = 2=#4aff5a
+palette = 3=#ffb000
+palette = 4=#4a9afa
+palette = 5=#c0673a
+palette = 6=#5fd7af
+palette = 7=#b6f7b6
+palette = 8=#2f5a33
+palette = 9=#ff7d6a
+palette = 10=#7dff8a
+palette = 11=#ffd700
+palette = 12=#7dbaff
+palette = 13=#d4a574
+palette = 14=#8ff0c8
+palette = 15=#e6ffe6
+
+# ─── CRT shader (scanlines + curvature + bloom + flicker + noise) ─────
+custom-shader = ./ghostty-shaders/in-game-crt.glsl
+custom-shader-animation = true
+
+# ─── Window ──────────────────────────────────────────────────────────
+background-opacity = 0.97
+background-blur-radius = 20
+window-padding-x = 14
+window-padding-y = 10
+mouse-hide-while-typing = true

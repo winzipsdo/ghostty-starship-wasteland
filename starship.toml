@@ -1,0 +1,54 @@
+# Get editor completions based on the config schema
+"$schema" = 'https://starship.rs/config-schema.json'
+
+# Allow git modules enough time in large monorepos.
+command_timeout = 2000
+
+# ─── Fallout / Wasteland (Pip-Boy) theme ────────────────────────────────
+# Same module layout as the original config, only the palette is wasteland green.
+palette = "fallout"
+
+# Starship modules
+[character]
+success_symbol = "[[󰐼](pipboy) ❯](bright)"
+error_symbol = "[[󰐼](nuka) ❯](bright)"
+vimcmd_symbol = "[󰐼 ❮](amber)" # For use with zsh-vi-mode
+
+[git_branch]
+style = "bold pipboy"
+
+[directory]
+truncation_length = 4
+style = "bold bright"
+
+# ─── Wasteland palette (Pip-Boy green + rust/sand/amber accents) ─────────
+[palettes.fallout]
+pipboy = "#3bf94d"  # Pip-Boy primary phosphor green
+bright = "#7dff8a"  # bright green
+moss   = "#0e2f12"  # deep moss green
+moss2  = "#15431a"  # lighter moss
+rust   = "#c0673a"  # wasteland rust
+sand   = "#d4a574"  # sand
+amber  = "#ffb000"  # amber / radiation yellow
+rad    = "#ffd700"  # radiation highlight
+vault  = "#4a9afa"  # Vault-Tec blue
+nuka   = "#ff4757"  # Nuka-Cola red (error state)
+crust  = "#05140a"  # near-black background
+text   = "#b6f7b6"  # soft green text
+muted  = "#5a8a5e"  # dim green
+
+# ─── New Vegas amber monochrome variant (set palette above to "fallout_amber" to enable) ─
+[palettes.fallout_amber]
+pipboy = "#ffb000"
+bright = "#ffd27f"
+moss   = "#2a1c05"
+moss2  = "#3d2a08"
+rust   = "#c0673a"
+sand   = "#d4a574"
+amber  = "#ffd700"
+rad    = "#ffe066"
+vault  = "#e6a23c"
+nuka   = "#ff6b3d"
+crust  = "#140c02"
+text   = "#ffdca8"
+muted  = "#8a6a3a"
