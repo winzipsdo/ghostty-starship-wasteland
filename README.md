@@ -2,6 +2,8 @@
 
 A post-apocalyptic Pip-Boy phosphor terminal theme. Includes a Starship prompt palette, a Ghostty green-phosphor color scheme, and a CRT shader (scanlines / screen curvature / phosphor bloom / flicker).
 
+![Pip-Boy wasteland terminal preview](assets/preview.gif)
+
 > Fan-made, inspired by the Fallout series. Not affiliated with or endorsed by Bethesda Softworks / ZeniMax. "Fallout", "Pip-Boy", "Vault-Tec" and "Nuka-Cola" are trademarks of their respective owners; the names are used here only to describe the aesthetic.
 
 ## Layout (mirrors the installed paths)
