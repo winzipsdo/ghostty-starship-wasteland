@@ -5,7 +5,6 @@
 command_timeout = 2000
 
 # ─── Fallout / Wasteland (Pip-Boy) theme ────────────────────────────────
-# Same module layout as the original config, only the palette is wasteland green.
 palette = "fallout"
 
 # Starship modules

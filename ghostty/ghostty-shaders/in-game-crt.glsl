@@ -267,7 +267,7 @@ void mainImage(out vec4 fragColor, in vec2 fragCoord) {
 
 
     // Add flicker
-    fragColor *= 1.0 - FLICKER_STRENGTH/2.0*(1.0 + sin(2*PI*FLICKER_FREQUENCY*iTime));
+    fragColor.rgb *= 1.0 - FLICKER_STRENGTH/2.0*(1.0 + sin(2*PI*FLICKER_FREQUENCY*iTime));
 
 
     // Add noise
