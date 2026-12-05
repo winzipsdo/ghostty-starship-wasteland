@@ -1,0 +1,26 @@
+# Fallout / Pip-Boy green phosphor palette
+background = 071107
+foreground = 4aff5a
+cursor-color = 7dff8a
+cursor-text = 071107
+selection-background = 1f5f25
+selection-foreground = d6ffd6
+split-divider-color = 1d4d22
+
+# 16-color ANSI — wasteland greens with amber / rust / vault accents
+palette = 0=#0a1a0a
+palette = 1=#ff5f4a
+palette = 2=#4aff5a
+palette = 3=#ffb000
+palette = 4=#4a9afa
+palette = 5=#c0673a
+palette = 6=#5fd7af
+palette = 7=#b6f7b6
+palette = 8=#2f5a33
+palette = 9=#ff7d6a
+palette = 10=#7dff8a
+palette = 11=#ffd700
+palette = 12=#7dbaff
+palette = 13=#d4a574
+palette = 14=#8ff0c8
+palette = 15=#e6ffe6

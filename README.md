@@ -13,12 +13,15 @@ ghostty-starship-wasteland/
 ├── starship.toml                          ->  ~/.config/starship.toml
 └── ghostty/
     ├── config                             ->  ~/.config/ghostty/config
+    ├── themes/
+    │   ├── wasteland-pipboy               ->  ~/.config/ghostty/themes/wasteland-pipboy
+    │   └── wasteland-amber                ->  ~/.config/ghostty/themes/wasteland-amber
     └── ghostty-shaders/
         └── in-game-crt.glsl               ->  ~/.config/ghostty/ghostty-shaders/in-game-crt.glsl
 ```
 
-> `ghostty/config` references the shader with the relative path `./ghostty-shaders/in-game-crt.glsl`,
-> so as long as you keep the directory layout above, the path will resolve correctly after install.
+> `ghostty/config` references the shader with the relative path `./ghostty-shaders/in-game-crt.glsl` and loads the theme by name from `~/.config/ghostty/themes/`,
+> so as long as you keep the directory layout above, everything will resolve correctly after install.
 
 ## Requirements
 
@@ -39,9 +42,11 @@ cd ghostty-starship-wasteland
 # Starship
 cp starship.toml ~/.config/starship.toml
 
-# Ghostty (including the CRT shader)
-mkdir -p ~/.config/ghostty/ghostty-shaders
+# Ghostty (config, themes, and the CRT shader)
+mkdir -p ~/.config/ghostty/themes ~/.config/ghostty/ghostty-shaders
 cp ghostty/config ~/.config/ghostty/config
+cp ghostty/themes/wasteland-pipboy ~/.config/ghostty/themes/
+cp ghostty/themes/wasteland-amber ~/.config/ghostty/themes/
 cp ghostty/ghostty-shaders/in-game-crt.glsl ~/.config/ghostty/ghostty-shaders/in-game-crt.glsl
 ```
 
@@ -52,19 +57,21 @@ Apply:
 
 ## Variant: New Vegas amber monochrome
 
-`starship.toml` ships with a `fallout_amber` palette. Change the line at the top of the file from
+Both Starship and Ghostty ship with matching New Vegas amber palettes:
 
-```toml
-palette = "fallout"
-```
-
-to
+1. In `~/.config/starship.toml`, change:
 
 ```toml
 palette = "fallout_amber"
 ```
 
-to switch to a New Vegas style amber monochrome look.
+2. In `~/.config/ghostty/config`, change:
+
+```ini
+theme = wasteland-amber
+```
+
+to switch the entire terminal to a New Vegas style amber monochrome look.
 
 ## Tuning the CRT effect
 

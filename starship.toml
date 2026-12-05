@@ -5,20 +5,81 @@
 command_timeout = 2000
 
 # ─── Fallout / Wasteland (Pip-Boy) theme ────────────────────────────────
+# Switch to "fallout_amber" (with Ghostty `theme = wasteland-amber`) for New Vegas mode.
 palette = "fallout"
 
-# Starship modules
+# ─── Core modules (original minimal two-line layout) ────────────────────
 [character]
-success_symbol = "[[󰐼](pipboy) ❯](bright)"
-error_symbol = "[[󰐼](nuka) ❯](bright)"
+success_symbol = "[󰐼](pipboy) [❯](bright)"
+error_symbol = "[󰐼](bold nuka) [❯](nuka)"
 vimcmd_symbol = "[󰐼 ❮](amber)" # For use with zsh-vi-mode
 
-[git_branch]
-style = "bold pipboy"
+[username]
+style_user = "amber"
+style_root = "bold nuka"
+format = '[$user]($style)'
+
+[hostname]
+style = "sand"
+format = '[@$hostname]($style) '
 
 [directory]
 truncation_length = 4
 style = "bold bright"
+read_only = "󰌾 "
+read_only_style = "nuka"
+
+[git_branch]
+style = "bold pipboy"
+format = '[on](muted) [$symbol$branch(:$remote_branch)]($style) '
+
+[git_status]
+format = '([$all_status](amber) )([$ahead_behind](vault) )'
+
+[git_state]
+format = '[\($state( $progress_current/$progress_total)\)](bold nuka) '
+
+[cmd_duration]
+style = "amber"
+format = '[took](muted) [$duration]($style) '
+
+[status]
+disabled = false
+style = "bold nuka"
+format = '[✕ $status]($style) '
+
+[jobs]
+style = "rad"
+format = '[✦ $number]($style) '
+
+# ─── Language / runtime modules (harmonized wasteland tones) ────────────
+[package]
+style = "sand"
+format = '[is](muted) [$symbol$version]($style) '
+
+[nodejs]
+style = "pipboy"
+format = '[via](muted) [$symbol($version )]($style)'
+
+[python]
+style = "sand"
+format = '[via](muted) [$symbol$pyenv_prefix($version )(\($virtualenv\) )]($style)'
+
+[rust]
+style = "rust"
+format = '[via](muted) [$symbol($version )]($style)'
+
+[golang]
+style = "vault"
+format = '[via](muted) [$symbol($version )]($style)'
+
+[java]
+style = "rust"
+format = '[via](muted) [$symbol($version )]($style)'
+
+[docker_context]
+style = "vault"
+format = '[via](muted) [$symbol$context]($style) '
 
 # ─── Wasteland palette (Pip-Boy green + rust/sand/amber accents) ─────────
 [palettes.fallout]
