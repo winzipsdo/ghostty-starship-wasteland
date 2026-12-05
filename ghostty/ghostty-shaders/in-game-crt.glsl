@@ -63,10 +63,10 @@
 
 // How much the screen flickers
 // x \in R : x >= 0
-#define FLICKER_STRENGTH 0.04
+#define FLICKER_STRENGTH 0.018
 // How fast the screen flickers
 // x \in R : x > 0
-#define FLICKER_FREQUENCY 15.0
+#define FLICKER_FREQUENCY 2.5
 
 // How much noise is added to filled areas
 // [0, 1]
